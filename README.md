@@ -17,10 +17,12 @@ Python, pandas, matplotlib, Jupyter Notebook
 4. Analyzed revenue by month, product and country
 
 ## Key Findings
-- Finding 1 (will add after seeing charts)
-- Finding 2
-- Finding 3
+- Revenue peaks in November 2011 (about £1.45M), likely driven by Christmas shopping. Sales rise steadily from September to November.
+- The UK accounts for about 85% of total revenue. Outside the UK, the Netherlands, Ireland (EIRE) and Germany are the top markets.
+- The top product by revenue is the Regency Cakestand 3 Tier (about £174K), followed by Paper Craft Little Birdie and the White Hanging Heart T-Light Holder.
+- Note: December 2011 looks low only because the data ends on 9 December.
 
+  
 ## Charts
 ![Monthly Revenue](images/monthly_revenue.png)
 ![Top Products](images/top_products.png)
