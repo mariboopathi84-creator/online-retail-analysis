@@ -1,2 +1,31 @@
-# online-retail-analysis
-Sales analysis of a UK online gift shop using Python
+# Online Retail Sales Analysis
+
+## Goal
+To find out which months, products and countries bring the most revenue for a UK-based online gift shop.
+
+## Dataset
+UCI Online Retail dataset: 541,909 transactions from Dec 2010 to Dec 2011.
+Source: https://archive.ics.uci.edu/dataset/352/online+retail
+
+## Tools Used
+Python, pandas, matplotlib, Jupyter Notebook
+
+## What I Did
+1. Loaded the data (541,909 rows)
+2. Cleaned it: removed duplicates, cancelled orders, zero or negative prices, and non-product rows like postage (522,697 rows remained)
+3. Created a Revenue column (Quantity x UnitPrice) and a Month column
+4. Analyzed revenue by month, product and country
+
+## Key Findings
+- Finding 1 (will add after seeing charts)
+- Finding 2
+- Finding 3
+
+## Charts
+![Monthly Revenue](images/monthly_revenue.png)
+![Top Products](images/top_products.png)
+![Top Countries](images/top_countries.png)
+
+## Files
+- `Online_Retail_Analysis.ipynb`: full code and analysis
+- `images/`: charts used in this README
